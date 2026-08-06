@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@iconify-json/ph": "^1.1.14",
-    "@nuxt/ui": "^3.0.0-alpha.10",
+    "@nuxt/ui": "^4.8.1",
     "@nuxtjs/mdc": "0.17.0",
     "@octokit/app": "^15.1.1",
     "@octokit/graphql": "^8.1.1",
